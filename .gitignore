@@ -18,3 +18,4 @@ __pycache__/
 # IMPORTANTE: No excluir archivos .jff ni Markdown
 !.jff
 !.md
+salidas/
