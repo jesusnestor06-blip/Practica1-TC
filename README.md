@@ -5,7 +5,7 @@
 
 ## Datos del Alumno
 * **Nombre:** Néstor Jesús Méndez Gutiérrez
-* **Boleta:** 2023630000
+* **Boleta:** 2025630504
 * **Grupo:** 4CV4
 * **Carrera:** Ingeniería en Sistemas Computacionales
 
