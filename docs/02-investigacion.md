@@ -166,3 +166,12 @@ Aunque el no determinismo otorga mayor flexibilidad y concisión en el diseño, 
 * Kelley, D. (1995). *Automata and formal languages: An introduction*. Prentice Hall.
 * Lewis, H. R., y Papadimitriou, C. H. (1998). *Elements of the theory of computation* (2.ª ed.). Prentice Hall.
 * Sipser, M. (2013). *Introduction to the theory of computation* (3.ª ed.). Cengage Learning.
+Amazon Web Services. (s. f.). *¿Qué es un repositorio?* AWS. https://aws.amazon.com/es/what-is/repo/
+* Atlassian. (s. f.). *Fusión de Git (git merge)*. Atlassian Git Tutorial. https://www.atlassian.com/es/git/tutorials/using-branches/git-merge
+* Desarrolladores Web. (s. f.). *GitHub: Todo lo que debes saber sobre esta plataforma*. https://desarrolladoresweb.org/github/github-todo-lo-que-debes-saber-sobre-guia-completa-y-detallada/
+* Git. (s. f.). *gitignore - Specifies intentionally untracked files to ignore*. Git Documentation. https://git-scm.com/docs/gitignore
+* GitHub. (s. f.). *Acerca de las solicitudes de incorporación de cambios (pull requests)*. Documentación de GitHub. https://docs.github.com/es/pull-requests/get-started/about-pull-requests
+* KeepCoding. (s. f.). *¿Qué es un commit en Git?* https://keepcoding.io/desarrollo-web/que-es-un-commit-en-git/
+* KeepCoding. (s. f.). *¿Qué son las ramas en Git?* https://keepcoding.io/desarrollo-web/que-son-las-ramas-en-git/
+* Kinsta. (s. f.). *Git vs. GitHub: ¿Cuál es la diferencia y cómo empezar?* https://kinsta.com/es/blog/git-vs-github/
+* Microsoft. (s. f.). *¿Qué es el control de versiones?* Microsoft Learn. https://learn.microsoft.com/es-es/devops/develop/git/what-is-version-control
